@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-publication-retry-policy",
+  "title": "UnlimitedBD Publication Retry Policy",
+  "summary": "Compute conservative retry eligibility for an upload operation using explicit outcome evidence and provider cooldown deadlines.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Bounded JSON object using the documented synthetic example schema.",
+    "outputs": "Deterministic JSON audit report; no external side effects.",
+    "limitations": "Does not estimate platform limits, discover Retry-After, rotate accounts, submit requests or automatically execute retries. Supply verified deadlines and authorization."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "retry-policy",
+    "rate-limits",
+    "idempotency",
+    "video-publishing",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#RetryPolicy",
+    "#RateLimits",
+    "#Idempotency",
+    "#VideoPublishing",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Compute conservative retry eligibility for an upload operation using explicit outcome evidence and provider cooldown deadlines. Does not estimate platform limits, discover Retry-After, rotate accounts, submit requests or automatically execute retries. Supply verified deadlines and authorization.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

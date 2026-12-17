@@ -1,0 +1,8 @@
+{
+  "now": "2026-01-03T00:00:00Z",
+  "last_attempt": "2026-01-01T00:00:00Z",
+  "outcome": "rejected_before_creation",
+  "min_delay_seconds": 86400,
+  "provider_not_before": "2026-01-02T00:00:00Z",
+  "authorization_valid": true
+}

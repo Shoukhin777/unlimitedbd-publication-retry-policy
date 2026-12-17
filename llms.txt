@@ -1,0 +1,9 @@
+# UnlimitedBD Publication Retry Policy
+
+> Compute conservative retry eligibility for an upload operation using explicit outcome evidence and provider cooldown deadlines.
+
+- [README](README.md): usage, example and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): offline audit function.
+
+Does not estimate platform limits, discover Retry-After, rotate accounts, submit requests or automatically execute retries. Supply verified deadlines and authorization.
